@@ -8,9 +8,9 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 
 # Зависимости от созданных файлов
-from Routers import router as start_router
-from loader import gettoken, getid
-from timer import scheduler
+from handlers.routers import router as start_router
+from handlers.loader import gettoken, getid
+from handlers.timer import scheduler
 
 logging.basicConfig(
     level=logging.INFO,
